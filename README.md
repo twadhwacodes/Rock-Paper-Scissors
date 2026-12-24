@@ -1,5 +1,8 @@
 <div align="center">
 
+<img width="1493" height="640" alt="d5151f3a-9fff-4abf-9725-79727de01e62" src="https://github.com/user-attachments/assets/dc2ed031-5568-4f0f-9f06-34dd87db31fe" />
+
+
 # Rock-Paper-Scissors
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
