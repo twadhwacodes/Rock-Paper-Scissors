@@ -2,7 +2,7 @@
 
 # Rock-Paper-Scissors
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](#license)
 
 CLI Rock-Paper-Scissors game in Python with optional betting, input validation, and score tracking.
 
