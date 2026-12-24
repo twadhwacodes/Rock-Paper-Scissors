@@ -2,6 +2,8 @@
 
 # Rock-Paper-Scissors
 
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Active-success)](#features)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](#license)
 
 CLI Rock-Paper-Scissors game in Python with optional betting, input validation, and score tracking.
