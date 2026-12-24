@@ -26,3 +26,12 @@ CLI Rock-Paper-Scissors game in Python with optional betting, input validation, 
 git clone [https://github.com/twadhwacodes/Rock-Paper-Scissors.git](https://github.com/twadhwacodes/Rock-Paper-Scissors.git)
 cd Rock-Paper-Scissors
 python rps.py
+```
+
+## Rules
+
+- **Rock** beats **Scissors** (and `r` / `rock` aliases are accepted)
+- **Scissors** beats **Paper** (and `s` / `scissor` / `scissors` aliases are accepted)
+- **Paper** beats **Rock** (and `p` / `paper` aliases are accepted)
+- **Matching moves** result in a tie (and refund your bet if betting is enabled)
+- **Betting payout:** If you win the match, you collect your stake plus the computer's random stake (`$100`–`$10,000`)
